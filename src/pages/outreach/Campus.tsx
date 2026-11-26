@@ -134,7 +134,7 @@ const january2024Camps: OutreachCamp[] = [
     photos: ["/images/campus/january-2024/5.jpg"],
   },
   {
-    venue: "ROSE OF SHARON AG CHURCH, KUNDRATHUR",
+    venue: "ROSE OF SHARON AG CHURCH, KUNDRATHUR",  
     details: ["Patients benefited: 64"],
     photos: ["/images/campus/january-2024/6.jpg"],
   },

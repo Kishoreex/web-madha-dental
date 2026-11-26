@@ -145,7 +145,7 @@ const faculty = [
     qualifications: "Senior Lecturer",
     image: pamilaImage,
     description:
-    "Dr.Pamila Mary Sabatini M, MDS,DFA. completed her studies from Sri Ramachandra Institute of higher Education and Research. She has published articles in both international and national journals. She also has presented her research work at national and International conferences. Extremely interested and passionate in Prosthodontics and implantology . "  },
+    "Dr.Pamila Mary Sabatini M, MDS,DFA. Currently working as Assistant Professor at Madha Dental College. Completed MDS Prosthodontics from Karpaga Vinayaga Institute of Dental Sciences.Completed BDS from Sri Ramachandra Institute of higher Education and Research. Completed DFA from Ajantha School of Arts. She  has published articles in both international and national journals. She also has presented her research work at national and International conferences. Extremely interested and passionate in Prosthodontics and implantology . "  },
   {
     name: "Dr. A. Vinitha",
     qualifications: "Senior Lecturer",
